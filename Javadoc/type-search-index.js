@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"Alle Klassen und Schnittstellen","u":"allclasses-index.html","k":"18"},{"p":"<Unnamed>","l":"Stack"},{"p":"<Unnamed>","l":"StackEmptyException","k":"13"},{"p":"<Unnamed>","l":"StackFullException","k":"13"},{"p":"<Unnamed>","l":"StackTest"}];updateSearchResults();

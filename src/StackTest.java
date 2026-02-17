@@ -7,7 +7,6 @@ public class StackTest {
     public static void main(String[] args) {
 
         try {
-            // ---------- NUMBER STACK TEST ----------
             // Create stack with capacity 3
             Stack<Integer> numberStack = new Stack<>(3);
 
@@ -30,8 +29,6 @@ public class StackTest {
             numberStack.push(40); // stack full now
             // numberStack.push(50); // uncomment to test exception
 
-
-            // ---------- TEXT STACK TEST ----------
             Stack<String> textStack = new Stack<>(2);
 
             textStack.push("Hello");
@@ -43,8 +40,6 @@ public class StackTest {
             System.out.println("Pop: " + textStack.pop());
             System.out.println("Pop: " + textStack.pop());
 
-            // Trigger StackEmptyException
-            // textStack.pop(); // uncomment to test exception
 
         } catch (StackFullException | StackEmptyException e) {
             System.out.println("Error: " + e.getMessage());
